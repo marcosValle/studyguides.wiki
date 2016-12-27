@@ -8,3 +8,5 @@
 * https://channel9.msdn.com/Shows/Defrag-Tools
 * https://www.akkadia.org/drepper/cpumemory.pdf
 * [Numbers every programmer should know](https://www.cs.cornell.edu/projects/ladis2009/talks/dean-keynote-ladis2009.pdf)
+* duartes.org/gustavo/blog/post/anatomy-of-a-program-in-memory/
+* https://landley.net/writing/memory-faq.txt
