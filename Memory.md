@@ -6,3 +6,5 @@
 * https://www.codeproject.com/articles/30815/an-anti-reverse-engineering-guide
 * http://dbp-consulting.com/tutorials/debugging/linuxProgramStartup.html
 * https://channel9.msdn.com/Shows/Defrag-Tools
+* https://www.akkadia.org/drepper/cpumemory.pdf
+* [Numbers every programmer should know](https://www.cs.cornell.edu/projects/ladis2009/talks/dean-keynote-ladis2009.pdf)
