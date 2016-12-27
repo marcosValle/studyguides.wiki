@@ -11,5 +11,8 @@
 ### Docker
 * https://www.udemy.com/docker-tutorial-for-devops-run-docker-containers/
 * https://ashishchaudhary.in/dockerizing-a-ctf
+* http://docker-saigon.github.io/post/Docker-Internals/
+* https://dadario.com.br/courses/docker-fundamentos-de-seguranca/
+
 ### Hosting
 * https://www.systenics.com/blog/setting-up-a-vmware-esxi-60-virtual-server-on-ovh-hosting/
