@@ -1,3 +1,15 @@
+# CTF
+## Practice
+* https://www.vulnhub.com/resources/
+* https://www.praetorian.com/challenges/
+* Modern Binary Exploitation
+* Root.me
+* Pwnable.kr
+* OverTheWire
+
+## Certifications
+* [CEH v9 materials](http://www.ethicalhackx.com/ceh-v9-download/)
+
 # How to host Attack-defense CTF
 ## Papers
 * [Ten Years of iCTF: The Good, The Bad, and The Ugly](https://ictf.cs.ucsb.edu/pdfs/2014_3GSE_iCTF.pdf)
