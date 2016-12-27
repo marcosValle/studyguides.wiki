@@ -1,4 +1,8 @@
 * https://techtalk.intersec.com/2013/07/memory-part-1-memory-types/
 * http://lwn.net/Articles/604287/
 * https://blog.techorganic.com/2016/03/18/64-bit-linux-stack-smashing-tutorial-part-3/
-* How debuggers work: Part 1 - Basics - Eli Bendersky's website
+* http://eli.thegreenplace.net/2011/01/23/how-debuggers-work-part-1
+* https://speakerdeck.com/milkmix/advanced-exploitation-on-linux-rop-and-infoleaks
+* https://www.codeproject.com/articles/30815/an-anti-reverse-engineering-guide
+* http://dbp-consulting.com/tutorials/debugging/linuxProgramStartup.html
+* https://channel9.msdn.com/Shows/Defrag-Tools
