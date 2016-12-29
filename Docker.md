@@ -29,10 +29,16 @@ At a minimum you could show your users on the README page that you have a passin
 
 [More][1]
 
+https://circleci.com/docs/docker/
+
 ## DockerHub
 
 ## DO
+https://docs.docker.com/machine/get-started-cloud/
+https://docs.docker.com/machine/drivers/digital-ocean/
 docker-machine create --driver digitalocean --digitalocean-access-token <xxxxx> docker-app-machine
+
+https://www.digitalocean.com/community/tutorials/how-to-configure-a-continuous-integration-testing-environment-with-docker-and-docker-compose-on-ubuntu-14-04
 
 # References
 * https://www.udemy.com/docker-tutorial-for-devops-run-docker-containers/
