@@ -6,6 +6,11 @@
 * Root.me
 * Pwnable.kr
 * OverTheWire
+* https://platform.avatao.com/paths/ee29eaed-cd00-4a4d-b4bd-4e3cd83d714b/challenge_list
+
+## Home Lab
+* http://resources.infosecinstitute.com/setting-pentest-lab-pfsense-virtualbox/
+http://fallc0nn.me/env-chroot-xpl.html
 
 ## Certifications
 * [CEH v9 materials](http://www.ethicalhackx.com/ceh-v9-download/)
