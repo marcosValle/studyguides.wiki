@@ -30,6 +30,14 @@ http://fallc0nn.me/env-chroot-xpl.html
 * https://ashishchaudhary.in/dockerizing-a-ctf
 * http://docker-saigon.github.io/post/Docker-Internals/
 * https://dadario.com.br/courses/docker-fundamentos-de-seguranca/
+* https://github.com/google/cadvisor/blob/master/README.md
+* https://github.com/pwning/docs/blob/master/suggestions-for-running-a-ctf.markdown
+
+### Jail challs
+* https://dhavalkapil.com/blogs/Combining-chroot-and-xinetd/
+* https://github.com/pwning/docs/blob/master/example.xinetd
+* https://hub.docker.com/r/eadom/ctf_xinetd/
+* http://fallc0nn.me/env-chroot-xpl.html
 
 ### Hosting
 * https://www.systenics.com/blog/setting-up-a-vmware-esxi-60-virtual-server-on-ovh-hosting/
