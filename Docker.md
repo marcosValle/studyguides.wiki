@@ -30,6 +30,7 @@ At a minimum you could show your users on the README page that you have a passin
 [More][1]
 
 https://circleci.com/docs/docker/
+http://bencane.com/2016/01/11/using-travis-ci-to-test-docker-builds/
 
 ## DockerHub
 
