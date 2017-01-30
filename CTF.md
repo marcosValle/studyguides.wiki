@@ -38,6 +38,7 @@ http://fallc0nn.me/env-chroot-xpl.html
 * https://github.com/pwning/docs/blob/master/example.xinetd
 * https://hub.docker.com/r/eadom/ctf_xinetd/
 * http://fallc0nn.me/env-chroot-xpl.html
+* https://johansdevblog.blogspot.com.co/2009/11/writing-python-xinetd-server.html
 
 ### Hosting
 * https://www.systenics.com/blog/setting-up-a-vmware-esxi-60-virtual-server-on-ovh-hosting/
