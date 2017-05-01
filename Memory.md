@@ -11,3 +11,4 @@
 * duartes.org/gustavo/blog/post/anatomy-of-a-program-in-memory/
 * https://landley.net/writing/memory-faq.txt
 * How main() is executed - ttp://www.tldp.org/LDP/LG/issue84/hawk.html
+* http://eli.thegreenplace.net/2011/11/03/position-independent-code-pic-in-shared-libraries/
